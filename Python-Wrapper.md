@@ -11,21 +11,27 @@ The role of the variable `text` is not clear here. It could be an input or an ou
  1. Make it "`const char **`" to state, that text is an input variable
  1. Use the annotation inside a comment section. If text is an input variable place following code before the function declaration:
 ```
-/**#annotate in: 0#**/
+/*#annotate in: 0#*/
 ```
- If text is an outputvariable, use 
+ If text is an output variable, use 
 ```
-/**#annotate out: 0#**/
+/*#annotate out: 0#*/
 ```
 
  The zero states, that the 0-th variable (we start counting from 0) is an input.
 
 Of course, you can mix the annotations if you have multiple input and outputs.
 
-Consider fthe function
-{{{myFunction(char** intext1, char* intext2, char* outtext3, char** outtext4)}}}
+Consider the function
 
-Here, one could use the annotation {{{#annotate in: 0,1 out: 2M,3}}}. The addional argument M says, that the output string outtext3 is manually allocated before entering the function. If you ommit that, the wrapper assumes that the variable is allocated inside the function.
+    myFunction(char* intext1, char* intext2, char** outtext3, char** outtext4)
+
+
+Here, one could use the annotation 
+
+    # annotate in: 0,1 out: 2M,3 #
+
+The additonal argument M says, that the output string outtext3 is manually allocated before entering the function. If you ommit that, the wrapper assumes that the variable is allocated inside the function.
 
 Lets have a look at a real word example:
 ```
@@ -50,7 +56,7 @@ The output arrays pointXArray, pointZArray are also marked as manually allocated
 ## General Syntax
 
 ```
-# annotate in: index[out: index[A](A][M][(sizeindex)])[#
+# annotate in: index[A][M][(sizeindex)] out: index[A][M][(sizeindex)] #
 ```
  - Optional arguments are given in square brackets [](M][(sizeindex)])
  - There is no need to annotate all variables, the generator makes some default assumptions
