@@ -1,5 +1,3 @@
-# log of the last changes made in TIGL.
-
 # Version 2.1.3
 
 08/12/2014
