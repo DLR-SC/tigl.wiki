@@ -2,11 +2,11 @@
 
  - [[Introduction]]
 
- - [[Installation Howto|Installation-instructions]]
+ - [Installation instructions](Installation-Howto)
 
- - [[Last-Changes|Latest-Changes]]
+ - [Last Changes](Last-Changes)
 
- - [[Road Map|Road.Map]]
+ - [Road Map](Road-Map)
 
  - [Using TIGLViewer script](TIGLViewerScriptInterface)
 
