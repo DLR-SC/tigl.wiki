@@ -11,7 +11,7 @@ Before you start development, you need to:
  1. Install **`git`** and **`cmake`** with your linux package manager
  1. The build of the TiGLViewer App requires a number of third party libraries to compile, like OpenSceneGraph, OpenCASCADE and others. Fortunately, you don't have to compile these for yourself as we provide prebuild ARM and x86 binaries for android. Please download them from http://sourceforge.net/projects/tigl/files/DevTools/3rdparty-android.tar.gz/download .
 
-  http://wiki.tigl.googlecode.com/git/images/TiGLViewerApp.jpg
+![](https://github.com/rainman110/tigl/wiki/images/TiGLViewerApp.jpg)
 
 # Details
 
@@ -41,7 +41,7 @@ export ANDROID_NDK_HOME=~/Devel/android-ndk-r9c/
 $ANDROID_SDK_HOME/tools/android
 ```
 and select both packages from the *Extras* repository as below
-  http://developer.android.com/images/tools/sdk-manager-support-libs.png
+    ![](http://developer.android.com/images/tools/sdk-manager-support-libs.png)
 
 
  - Extract the 3rd party precompiled libraries
