@@ -1,5 +1,3 @@
-# TiGL programmer's guide
-
 <!-- No auto-Table of Contents support! -->
 # TiGL Mandatory C++ Style Guidelines
 
