@@ -71,40 +71,40 @@ profileBuilder.Add(profiles, myEdge4);
 **Functions**: BRepTools_WireExplorer, TopExp_Explorer, TopExp::MapShapes
 
 **Examples**:
-1. Get edges of wire:
-```cpp
-TopoDS_Wire myWire = ...;
-for (BRepTools_WireExplorer wireExplorer(wire); wireExplorer.More(); wireExplorer.Next())
-{
-    const TopoDS_Edge& edge = wireExplorer.Current();
-    // do something with edge
-}
-```
- 
-2. Get face of shape:
-```cpp
-TopoDS_Shape myShape= ...;
-for(TopoDS_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); faceExplorer.Next())
-{
-    // get current face and convert to TopoDS_Face
-    const TopoDS_Face& face = TopoDS::Face(faceExplorer.Current());
-    // do something with face
-}
-```
- 1. Get face of shape alternative:
-```cpp
-TopoDS_Shape myShape= ...;
-TopTools_IndexedMapOfShape faceMap;
-TopExp::MapShapes(myShape, TopAbs_FACE, faceMap);
-for(int i = 1; i <= faceMap.Extend(); ++i)
-{
-    // get current face and convert to TopoDS_Face
-   const TopoDS_Face& face = TopoDS::Face(faceMap(i));
-}
-```
+ 1. Get edges of wire:
 
+ ```cpp
+ TopoDS_Wire myWire = ...;
+ for (BRepTools_WireExplorer wireExplorer(wire); wireExplorer.More(); wireExplorer.Next())
+ {
+     const TopoDS_Edge& edge = wireExplorer.Current();
+     // do something with edge
+ }
+ ```
 
+ 2. Get face of shape:
 
+ ```cpp
+ TopoDS_Shape myShape= ...;
+ for(TopoDS_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); faceExplorer.Next())
+ {
+     // get current face and convert to TopoDS_Face
+     const TopoDS_Face& face = TopoDS::Face(faceExplorer.Current());
+     // do something with face
+ }
+ ```
+ 3. Get face of shape alternative:
+
+ ```cpp
+ TopoDS_Shape myShape= ...;
+ TopTools_IndexedMapOfShape faceMap;
+ TopExp::MapShapes(myShape, TopAbs_FACE, faceMap);
+ for(int i = 1; i <= faceMap.Extend(); ++i)
+ {
+     // get current face and convert to TopoDS_Face
+    const TopoDS_Face& face = TopoDS::Face(faceMap(i));
+ }
+ ```
 
 ### Access underlying geometry
 
@@ -112,38 +112,42 @@ for(int i = 1; i <= faceMap.Extend(); ++i)
 
 **Examples**:
  1. Get Geom_Surface from TopoDS_Face:
-```cpp
-TopoDS_Face face = ...
-// get surface and set bounds
-Handle_Geom_Surface surface = BRep_Tool::Surface(face);
-```
+
+ ```cpp
+ TopoDS_Face face = ...
+ // get surface and set bounds
+ Handle_Geom_Surface surface = BRep_Tool::Surface(face);
+ ```
  2. Get U,V bounds of TopoDS_Face:
-```cpp
-TopoDS_Face face = ...
-Standard_Real umin, umax, vmin, vmax;
-BRepTools::UVBounds(face, umin, umax, vmin, vmax)
-```
+
+ ```cpp
+ TopoDS_Face face = ...
+ Standard_Real umin, umax, vmin, vmax;
+ BRepTools::UVBounds(face, umin, umax, vmin, vmax)
+ ```
  3. Get bounded Geom_Curve from TopoDS_Edge:
-```cpp
-TopoDS_Edge edge = ...;
-Standard_Real umin, umax;
-// get yet unbounded curve and parameter bounds (umin, umax)
-Handle(Geom_Curve) curve = BRep_Tool::Curve(edge, umin, umax);
-// trim curve to represent edge
-curve = new Geom_TrimmedCurve(curve, umin, umax);
-```
+
+ ```cpp
+ TopoDS_Edge edge = ...;
+ Standard_Real umin, umax;
+ // get yet unbounded curve and parameter bounds (umin, umax)
+ Handle(Geom_Curve) curve = BRep_Tool::Curve(edge, umin, umax);
+ // trim curve to represent edge
+ curve = new Geom_TrimmedCurve(curve, umin, umax);
+ ```
  4. Get parametric curve on TopoDS_Face. The resulting curve will be the curve projected into the u,v domain of the face
-```cpp
-TopoDS_Face face=...
-// Edge must be an edge on the face!!!
-TopoDS_Edge egde=...
-Standard_Real umin, umax;
-// 2d because curve is stored in UV space of surface
-// get curve handle and paramter bounds
-Handle_Geom2d_Curve hcurve = BRep_Tool::CurveOnSurface(edge, face, umin, umax);
-// make bounded curve, else hcurve is inifinte
-hcurve = new Geom2d_TrimmedCurve(hcurve, umin, umax);
-```
+
+ ```cpp
+ TopoDS_Face face=...
+ // Edge must be an edge on the face!!!
+ TopoDS_Edge egde=...
+ Standard_Real umin, umax;
+ // 2d because curve is stored in UV space of surface
+ // get curve handle and paramter bounds
+ Handle_Geom2d_Curve hcurve = BRep_Tool::CurveOnSurface(edge, face, umin, umax);
+ // make bounded curve, else hcurve is inifinte
+ hcurve = new Geom2d_TrimmedCurve(hcurve, umin, umax);
+ ```
 
 ### Read and Save TopoDS_Shape to file
 
