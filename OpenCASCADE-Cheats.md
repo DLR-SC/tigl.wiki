@@ -10,19 +10,19 @@ The opencascade reference documentation: http://dev.opencascade.org/doc/refman/h
 
 ### Intersections
 
-<table>
-  <tr><td>*Task*</td><td>*Function/Class*</td></tr>
-  <tr><td>curve - surface</td><td>GeomAPI_IntCS</td></tr>
-</table>
+| Task            | Function/Class |
+|-----------------|----------------|
+| curve - surface | `GeomAPI_IntCS` |
+
 
 ### Projections
 
-<table>
-  <tr><td>*Task*</td><td>*Function/Class*</td></tr>
-  <tr><td>point -> curve</td><td>GeomAPI_ProjectPointOnCurve</td></tr>
-  <tr><td>point -> surface</td><td>GeomAPI_ProjectPointOnSurf</td></tr>
-  <tr><td>curve -> surface</td><td>GeomProjLib::Project</td></tr>
-</table>
+| Task             | Function/Class                |
+|------------------|-------------------------------|
+| point -> curve   | `GeomAPI_ProjectPointOnCurve` |
+| point -> surface | `GeomAPI_ProjectPointOnSurf`  |
+| curve -> surface | `GeomProjLib::Project`        |
+
 
 ### Get curve length
 
