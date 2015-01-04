@@ -29,7 +29,7 @@ The opencascade reference documentation: http://dev.opencascade.org/doc/refman/h
 **Functions**: GCPnts_AbscissaPoint::Length
 
 **Example**:
-```
+```cpp
 Handle_Geom_Curve curve = ...
 Standard_Real umin = curve->FirstParamter();
 Standard_Real umax = curve->LastParamter();
@@ -39,7 +39,7 @@ Standard_Real length = GCPnts_AbscissaPoint::Length(adaptorCurve, umin, umax);
 
 ### Create a ruled surface
 
-```
+```cpp
 Handle(Geom_Curve) aCrv1 = ...;
 Handle(Geom_Curve) aCrv2 = ...;
 Handle(Geom_Surface) aSurf = GeomFill::Surface (aCrv1, aCrv2);
@@ -52,7 +52,7 @@ Handle(Geom_Surface) aSurf = GeomFill::Surface (aCrv1, aCrv2);
 **Functions**: TopoDS::Face, TopoDS::Wire, TopoDS::Edge...
 
 **Examples**:
-```
+```cpp
 TopoDS_Face& face = TopoDS::Face(faceShape);
 TopoDS_Face& edge = TopoDS::Edge(edgeShape);
 ```
@@ -62,7 +62,7 @@ TopoDS_Face& edge = TopoDS::Edge(edgeShape);
 **Functions**: BRep_Builder::Add
 
 **Examples**:
-```
+```cpp
 TopoDS_Compound profiles;
 BRep_Builder profileBuilder;
 profileBuilder.MakeCompound(profiles);
@@ -76,7 +76,7 @@ profileBuilder.Add(profiles, myEdge4);
 
 **Examples**:
  1. Get edges of wire:
-```
+```cpp
 TopoDS_Wire myWire = ...;
 for (BRepTools_WireExplorer wireExplorer(wire); wireExplorer.More(); wireExplorer.Next())
 {
@@ -85,7 +85,7 @@ for (BRepTools_WireExplorer wireExplorer(wire); wireExplorer.More(); wireExplore
 }
 ```
  1. Get face of shape:
-```
+```cpp
 TopoDS_Shape myShape= ...;
 for(TopoDS_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); faceExplorer.Next())
 {
@@ -95,7 +95,7 @@ for(TopoDS_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); fac
 }
 ```
  1. Get face of shape alternative:
-```
+```cpp
 TopoDS_Shape myShape= ...;
 TopTools_IndexedMapOfShape faceMap;
 TopExp::MapShapes(myShape, TopAbs_FACE, faceMap);
@@ -115,19 +115,19 @@ for(int i = 1; i <= faceMap.Extend(); ++i)
 
 **Examples**:
  1. Get Geom_Surface from TopoDS_Face:
-```
+```cpp
 TopoDS_Face face = ...
 // get surface and set bounds
 Handle_Geom_Surface surface = BRep_Tool::Surface(face);
 ```
  1. Get U,V bounds of TopoDS_Face:
-```
+```cpp
 TopoDS_Face face = ...
 Standard_Real umin, umax, vmin, vmax;
 BRepTools::UVBounds(face, umin, umax, vmin, vmax)
 ```
  1. Get bounded Geom_Curve from TopoDS_Edge:
-```
+```cpp
 TopoDS_Edge edge = ...;
 Standard_Real umin, umax;
 // get yet unbounded curve and parameter bounds (umin, umax)
@@ -136,7 +136,7 @@ Handle(Geom_Curve) curve = BRep_Tool::Curve(edge, umin, umax);
 curve = new Geom_TrimmedCurve(curve, umin, umax);
 ```
  1. Get parametric curve on TopoDS_Face. The resulting curve will be the curve projected into the u,v domain of the face
-```
+```cpp
 TopoDS_Face face=...
 // Edge must be an edge on the face!!!
 TopoDS_Edge egde=...
@@ -153,7 +153,7 @@ hcurve = new Geom2d_TrimmedCurve(hcurve, umin, umax);
 **Classes**: BRepTools::Write, BRepTools::Read
 
 **Example**:
-```
+```cpp
 TopoDS_Shape myShape=...
 ///store to disc
 BRepTools::Write(myShape, "shape.brep");
@@ -168,7 +168,7 @@ BRepTools::Read(myShape, "otherShape.brep", b);
 **Classes**: BRepBuilderAPI_Sewing
 
 **Example**:
-```
+```cpp
 BRepBuilderAPI_Sewing shellMaker;
 shellMaker.Add(face1);
 shellMaker.Add(face2);
@@ -184,7 +184,7 @@ TopoDS_Shape shell = shellMaker.SewedShape();
 **Classes**: BRepBuilderAPI_MakeSolid
 
 **Example**:
-```
+```cpp
 // Shape that contains at least one shell
 TopoDS_Shape shellShape = ...
 
@@ -205,13 +205,13 @@ TopoDS_Shape solid = solidmaker.Solid();
 
 **Examples**:
  1. Fuse/boolean add two shapes:
-```
+```cpp
 TopoDS_Shape shape1 = ...
 TopoDS_Shape shape2 = ...
 TopoDS_Shape result = BRepAlgoAPI_Fuse(shape1, shape2);
 ```
  1. Multiple different boolean operations on same shapes (efficiently):
-```
+```cpp
 TopoDS_Shape shape1 = ...
 TopoDS_Shape shape2 = ...
 
@@ -236,7 +236,7 @@ TopoDS_Shape cut2Result  = BRepAlgoAPI_Cut(shape2, shape1, dsFill);
 **Classes**: gce_MakeRotation, BRepBuilderAPI_Transform
 
 **Example**:
-```
+```cpp
 // rotation 
 double rad = ...
 
@@ -257,7 +257,7 @@ BRepBuilderAPI_Transform form(shape,trans);
 
 **Example**:
 
-```
+```cpp
 TopoDS_Face face = ...
 
 // create 2 u and v iso curves
