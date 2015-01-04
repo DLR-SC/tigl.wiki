@@ -2,7 +2,7 @@
 
 The opencascade reference documentation: http://dev.opencascade.org/doc/refman/html/index.html
 
-## Geometry based operations (Geom1. )
+## Geometry based operations (Geom)
 
 ### Intersections
 
