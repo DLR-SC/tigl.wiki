@@ -1,12 +1,8 @@
-# CheatSheet for common OpenCASCADE operations
-
 # OpenCASCADE recipies
-
-<wiki:toc max_depth="3" />
 
 The opencascade reference documentation: http://dev.opencascade.org/doc/refman/html/index.html
 
-## Geometry based operations (Geom***)
+## Geometry based operations (Geom1. )
 
 ### Intersections
 
@@ -75,7 +71,7 @@ profileBuilder.Add(profiles, myEdge4);
 **Functions**: BRepTools_WireExplorer, TopExp_Explorer, TopExp::MapShapes
 
 **Examples**:
- 1. Get edges of wire:
+1. Get edges of wire:
 ```cpp
 TopoDS_Wire myWire = ...;
 for (BRepTools_WireExplorer wireExplorer(wire); wireExplorer.More(); wireExplorer.Next())
@@ -84,7 +80,8 @@ for (BRepTools_WireExplorer wireExplorer(wire); wireExplorer.More(); wireExplore
     // do something with edge
 }
 ```
- 1. Get face of shape:
+ 
+2. Get face of shape:
 ```cpp
 TopoDS_Shape myShape= ...;
 for(TopoDS_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); faceExplorer.Next())
@@ -120,13 +117,13 @@ TopoDS_Face face = ...
 // get surface and set bounds
 Handle_Geom_Surface surface = BRep_Tool::Surface(face);
 ```
- 1. Get U,V bounds of TopoDS_Face:
+ 2. Get U,V bounds of TopoDS_Face:
 ```cpp
 TopoDS_Face face = ...
 Standard_Real umin, umax, vmin, vmax;
 BRepTools::UVBounds(face, umin, umax, vmin, vmax)
 ```
- 1. Get bounded Geom_Curve from TopoDS_Edge:
+ 3. Get bounded Geom_Curve from TopoDS_Edge:
 ```cpp
 TopoDS_Edge edge = ...;
 Standard_Real umin, umax;
@@ -135,7 +132,7 @@ Handle(Geom_Curve) curve = BRep_Tool::Curve(edge, umin, umax);
 // trim curve to represent edge
 curve = new Geom_TrimmedCurve(curve, umin, umax);
 ```
- 1. Get parametric curve on TopoDS_Face. The resulting curve will be the curve projected into the u,v domain of the face
+ 4. Get parametric curve on TopoDS_Face. The resulting curve will be the curve projected into the u,v domain of the face
 ```cpp
 TopoDS_Face face=...
 // Edge must be an edge on the face!!!
