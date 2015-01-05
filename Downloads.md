@@ -2,26 +2,33 @@
 
 ## The current version of TIGL is 2.1.3
 
-For detailed info on what's new, read the **[[Last Changes|Changelog]]**.
+For detailed info on what's new, read the **[[Last Changes|Last-Changes]]**.
 
-[[Installation Howto|System prerequisites and installation howto]]
+[[Installation Howto|Installation-Howto]]
 
-Please make sure that you choose the right package for your PC. Our precompiled packages are shipped with all required libraries, including OpenCASCADE and Qt. There is no need to install them separately. If you experience any issues, please submit them to our [bugtracker](http://code.google.com/p/tigl/issues/list).
+Please make sure that you choose the right package for your PC. Our precompiled packages are shipped with all required libraries, including OpenCASCADE and Qt. There is no need to install them separately. If you experience any issues, please submit them to our [issue tracker](https://github.com/rainman110/tigl/issues).
 
 ## Windows
 
 <table>
   <tr><td></td><td>32-bit OS</td><td>64-bit OS</td></tr>
-  <tr><td>Installer</td><td>[TIGL-2.1.3-win32.exe](http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win32.exe/download)</td><td>[TIGL-2.1.3-win64.exe](http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win64.exe/download)</td></tr>
-  <tr><td>Zip-Archive</td><td>[TIGL-2.1.3-win32.zip](http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win32.zip/download)</td><td>[TIGL-2.1.3-win64.zip](http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win64.zip/download)</td></tr>
+  <tr><td>Installer</td>
+      <td><a href="http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win32.exe/download">TIGL-2.1.3-win32.exe</a></td>
+      <td><a href="http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win64.exe/download">TIGL-2.1.3-win64.exe</a></td>
+  </tr>
+  <tr><td>Zip-Archive</td>
+      <td><a href="http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win32.zip/download">TIGL-2.1.3-win32.zip</a></td>
+      <td><a href="http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-win64.zip/download">TIGL-2.1.3-win64.zip</a></td>
+  </tr>
 </table>
 
 ### Nightly Builds
 
-Nightly builds for Windows (32 and 64 bit) can be downloaded at our sourceforge page at 
-[## Mac OS X =
+Nightly builds for Windows (32 and 64 bit) can be downloaded at our [sourceforge page](http://sourceforge.net/projects/tigl/files/)
 
-Build for Lion and above: [http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-Darwin.dmg/download TIGL-2.1.3-Darwin.dmg](http://sourceforge.net/projects/tigl/files/]) 
+## Mac OS X
+
+Build for Lion and above: [TIGL-2.1.3-Darwin.dmg](http://sourceforge.net/projects/tigl/files/Releases/2.1.3/TIGL-2.1.3-Darwin.dmg/download)
 
 ## Linux
 
