@@ -6,33 +6,33 @@
 
 TIGL is available for Linux, MS-Windows and Apple OS X platforms. 
 
-Binaries for these systems can be downloaded from the [downloads](http://code.google.com/p/tigl/downloads/list) section. In addition, the we provide the source code of the latest release or the development code can be downloaded from the [Git repository](http://code.google.com/p/tigl/source/checkout).
+Binaries for these systems can be downloaded from the [release](https://github.com/rainman110/tigl/releases) section. 
 
 # Installation
 
-Windows: Download the installer package and install it. 
-Linux: Go to the download page and follow the instructions. If you can't install packages for your system, please use the installation script [get_tigl_tixi.sh](http://tigl.googlecode.com/git/contrib/get_tigl_tixi.sh)
+ * Windows: Either download the installer package and install it or extract the zip file. 
+ * Linux: Go to the download page and follow the instructions. If you can't install packages for your system, please use the installation script [get_tigl_tixi.sh](https://raw.githubusercontent.com/rainman110/tigl/master/misc/get_tigl_tixi.sh)
 
 
 # Building TiGL from source
 
 ## Getting the prerequisites
 
-Tixi depends on following software/libraries to build properly:
-  1. cmake (http://www.cmake.org/)
-  1. OpenCascade or OCE.
-   - **Windows**: please download the latest OpenCascade Release from http://www.opencascade.org/.
-   - **Linux**: please download our pre-compiled oce version from [- *Mac*: Please download OCE from [https://code.google.com/p/oce-binaries/](http://download.opensuse.org/repositories/home:/martinsiggel/])
-  1. TiXI (http://tixi.googlecode.com)
-  1. Optional: Qt 4 (http://qt-project.org/) for building TiGLViewer
-  1. Optional: Google Glog (https://code.google.com/p/google-glog/)
+TiGL depends on following software/libraries to build properly:
+  1. CMake (http://www.cmake.org/)
+  2. OpenCascade or OCE.
+   - **Windows**: Download the latest OCE binaries from https://github.com/tpaviot/oce/releases.
+   - **Linux**: Download our pre-compiled OCE packages from the [Open Build Service](https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=OCE-devel)
+   - **Mac**: Build OCE from sources (see https://github.com/tpaviot/oce/wiki/Build-(Mac-OSX))
+  3. TiXI (http://tixi.googlecode.com)
+  4. Optional: Qt 4 (http://qt-project.org/) for building TiGLViewer
+
 
 ### Windows
 
  - Download the CMake installer from http://www.cmake.org/ and install it.
- - Download and install OpenCASCADE.
+ - Download and install OpenCASCADE/OCE.
  - Optional: Download and install Qt 4
- - Optional: Download and build google glog. Altenatively, you can also download a precompiled version from [https://code.google.com/p/tigl/downloads/detail?name=external-libs-vc9.zip]
 
 ### Ubuntu / Debian Linux
 
@@ -48,13 +48,14 @@ sudo apt-get update
 sudo apt-get install cmake libtixi-dev qt4-dev-tools liboce-foundation-dev liboce-modeling-dev liboce-ocaf-dev liboce-ocaf-lite-dev liboce-visualization-dev 
 ```
 
-Optional: Google glog has to be manually compiled.
 
 ### Mac OS X
 
 Download the CMake installer from http://www.cmake.org/ and install it.
 
-Install the qt4, and the oce binaries. Tixi has to be build from source (see https://code.google.com/p/tixi/wiki/InstallationHowto)
+Build OCE as described [here](https://github.com/tpaviot/oce/wiki/Build-%28Mac-OSX%29)
+
+Download and install QT 4.8 or newer. Tixi has to be build from source (see https://code.google.com/p/tixi/wiki/InstallationHowto)
 
 ## Compiling and Installing
 
