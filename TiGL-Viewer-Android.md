@@ -18,72 +18,84 @@ Before you start development, you need to:
 From now on, we assume, that each downloaded file is located under ~/Downloads/. All commands will be executed from a shell terminal.
 
  - Open a shell and create a development directory "Devel" and go into the directory.
-```
-mkdir ~/Devel
-cd ~/Devel
-```
+
+ ```bash
+ mkdir ~/Devel
+ cd ~/Devel
+ ```
  - Extract the Java JDK, the Android SDK and NDK. Please note, that the downloaded files might be named differently.
-```
-tar -zxvf ~/Downloads/jdk-7u45-linux-i586.tar.gz
-unzip ~/Downloads/adt-bundle-linux-x86-20131030.zip
-tar -jxvf ~/Downloads/android-ndk-r9c-linux-x86.tar.bz2
-```
+
+ ```bash
+ tar -zxvf ~/Downloads/jdk-7u45-linux-i586.tar.gz
+ unzip ~/Downloads/adt-bundle-linux-x86-20131030.zip
+ tar -jxvf ~/Downloads/android-ndk-r9c-linux-x86.tar.bz2
+ ```
  - Set the JAVA_HOME, the ANDROID_SDK_HOME and ANDROID_NDK_HOME environment variables
-```
-export JAVA_HOME=~/Devel/jdk1.7.0_45/
-export ANDROID_SDK_HOME=~/Devel/adt-bundle-linux-x86-20131030/sdk/
-export ANDROID_NDK_HOME=~/Devel/android-ndk-r9c/
-```
+
+ ```bash
+ export JAVA_HOME=~/Devel/jdk1.7.0_45/
+ export ANDROID_SDK_HOME=~/Devel/adt-bundle-linux-x86-20131030/sdk/
+ export ANDROID_NDK_HOME=~/Devel/android-ndk-r9c/
+ ```
 
 
  - Install the android support library and repository. Type:
-```
-$ANDROID_SDK_HOME/tools/android
-```
-and select both packages from the *Extras* repository as below
+
+ ```bash
+ $ANDROID_SDK_HOME/tools/android
+ ```
+ and select both packages from the *Extras* repository as below
     ![](http://developer.android.com/images/tools/sdk-manager-support-libs.png)
 
 
  - Extract the 3rd party precompiled libraries
-```
-tar -zxvf ~/Downloads/3rdparty-android.tar.gz
-```
+
+ ```bash
+ tar -zxvf ~/Downloads/3rdparty-android.tar.gz
+ ```
  - Download the TiXI xml library into the 3rdparty folder
-```
-cd 3rdparty-android
-git clone https://code.google.com/p/tixi/
-```
+
+ ```bash
+ cd 3rdparty-android
+ git clone https://code.google.com/p/tixi/
+ ```
  - Prepare tixi for android build by typing in
-```
-echo  \
-"#ifndef TIXI_VERSION_H
-#define TIXI_VERSION_H
-#define TIXI_VERSION_STRING      \"2.1.0\"
-#endif" \
-> tixi/src/tixi_version.h
-```
+ 
+ ```bash
+ echo  \
+ "#ifndef TIXI_VERSION_H
+ #define TIXI_VERSION_H
+ #define TIXI_VERSION_STRING      \"2.1.0\"
+ #endif" \
+ > tixi/src/tixi_version.h
+ ```
  - Set your NDK_MODULE_PATH environment variable so that the build process finds your 3rdparty libraries:
-```
-export NDK_MODULE_PATH=~/Devel/3rdparty-android
-```
+
+ ```bash
+ export NDK_MODULE_PATH=~/Devel/3rdparty-android
+ ```
  - Get the tigl android code with git
-```
-cd ~/Devel
-git clone -b android https://code.google.com/p/tigl
-cd tigl
-```
+
+ ```bash
+ cd ~/Devel
+ git clone -b android https://code.google.com/p/tigl
+ cd tigl
+ ```
  - Configure tigl with cmake
-```
-cmake -DTIGL_ANDROID=ON .
-```
+ 
+ ```bash
+ cmake -DTIGL_ANDROID=ON .
+ ```
  - If no errors occured during the cmake configuration step, you can do the build by typing
-```
-make
-```
+
+ ```bash
+ make
+ ```
   If you get an error like *failed to find target android-15*, please check, which android platform your Android SDK supports by entering
-```
-$ANDROID_SDK_HOME/tools/android list targets
-```
+
+ ```bash
+ $ANDROID_SDK_HOME/tools/android list targets
+ ```
   and change the file TiGLViewerAndroid/build.gradle to your SDK target. Another 'make' will do the rest.
  - The resulting apk file can be found under TiGLViewerAndroid/build/apk
 **Happy coding!**
