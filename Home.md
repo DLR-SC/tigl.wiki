@@ -4,7 +4,7 @@ Welcome to the TiGL Wiki!
  * [Download](Downloads)
  * [Changelog](Last-Changes)
  * [Reference documentation](http://tigl.sourceforge.net/Doc/index.html)
- * [Building](Installation-Howto)
+ * [Building](Building-TiGL-from-Source)
  * [Building on Android](TiGL-Viewer-Android)
 
 ## Developer related informations
