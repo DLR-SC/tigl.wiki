@@ -63,7 +63,7 @@ From now on, we assume, that each downloaded file is located under ~/Downloads/.
  echo  \
  "#ifndef TIXI_VERSION_H
  #define TIXI_VERSION_H
- #define TIXI_VERSION_STRING      \"2.1.0\"
+ #define TIXI_VERSION_STRING      \"2.1.1\"
  #endif" \
  > tixi/src/tixi_version.h
  ```
