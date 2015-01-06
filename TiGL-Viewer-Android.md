@@ -1,6 +1,6 @@
-# Building the TiGLViewer Android App with Linux
+![](https://github.com/rainman110/tigl/wiki/images/TiGLViewerApp.jpg)
 
-# Introduction
+# Building the TiGLViewer Android App with Linux
 
 In this page we want to give a step by step tutorial, how to build the TiGLViewer Android App from Linux. You can also build the App from Windows with slightly modified instructions.
 
@@ -10,8 +10,6 @@ Before you start development, you need to:
  1. Download the Android NDK from http://developer.android.com/tools/sdk/ndk
  1. Install **`git`** and **`cmake`** with your linux package manager
  1. The build of the TiGLViewer App requires a number of third party libraries to compile, like OpenSceneGraph, OpenCASCADE and others. Fortunately, you don't have to compile these for yourself as we provide prebuild ARM and x86 binaries for android. Please download them from http://sourceforge.net/projects/tigl/files/DevTools/3rdparty-android.tar.gz/download .
-
-![](https://github.com/rainman110/tigl/wiki/images/TiGLViewerApp.jpg)
 
 # Details
 
