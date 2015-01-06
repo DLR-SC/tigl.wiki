@@ -1,21 +1,3 @@
-# Installation instructions for tigl.
-
-<!-- No auto-Table of Contents support! -->
-
-# Getting TiGL
-
-TIGL is available for Linux, MS-Windows and Apple OS X platforms. 
-
-Binaries for these systems can be downloaded from the [release](https://github.com/rainman110/tigl/releases) section. 
-
-# Installation
-
- * Windows: Either download the installer package and install it or extract the zip file. 
- * Linux: Go to the download page and follow the instructions. If you can't install packages for your system, please use the installation script [get_tigl_tixi.sh](https://raw.githubusercontent.com/rainman110/tigl/master/misc/get_tigl_tixi.sh)
-
-
-# Building TiGL from source
-
 ## Getting the prerequisites
 
 TiGL depends on following software/libraries to build properly:
