@@ -1,5 +1,3 @@
-# latest release
-
 ## The current version of TIGL is 2.1.3
 
 For detailed info on what's new, read the [Last Changes](https://github.com/rainman110/tigl/releases).
