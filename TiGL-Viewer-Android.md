@@ -96,4 +96,5 @@ From now on, we assume, that each downloaded file is located under ~/Downloads/.
  ```
   and change the file TiGLViewerAndroid/build.gradle to your SDK target. Another 'make' will do the rest.
  - The resulting apk file can be found under TiGLViewerAndroid/build/apk
+
 **Happy coding!**
