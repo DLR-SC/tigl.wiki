@@ -4,7 +4,9 @@ TiGL depends on following software/libraries to build properly:
   1. CMake (http://www.cmake.org/)
   2. OpenCascade or OCE.
    - **Windows**: Download the latest OCE binaries from https://github.com/tpaviot/oce/releases.
-   - **Linux**: Download our pre-compiled OCE packages from the [Open Build Service](https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=OCE-devel)
+   - **Linux**: Download our pre-compiled OCE packages from the Open Build Service
+      - For rpm based distros (OpenSuse, RedHat...) <https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=OCE-devel>
+      - For deb based distros (Debian, Ubuntu, Mint...) <https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=liboce-dev>
    - **Mac**: Build OCE from sources (see https://github.com/tpaviot/oce/wiki/Build-(Mac-OSX))
   3. TiXI (http://tixi.googlecode.com)
   4. Optional: Qt 4 (http://qt-project.org/) for building TiGLViewer
