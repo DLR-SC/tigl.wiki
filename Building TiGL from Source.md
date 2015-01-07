@@ -29,7 +29,7 @@ Replace the string xUbuntu_13.0 by your distribution id. This allows installing 
 The required software can be installed via
 ```
 sudo apt-get update
-sudo apt-get install cmake libtixi-dev qt4-dev-tools liboce-foundation-dev liboce-modeling-dev liboce-ocaf-dev liboce-ocaf-lite-dev liboce-visualization-dev 
+sudo apt-get install cmake libtixi-dev qt4-dev-tools liboce-dev
 ```
 
 
