@@ -9,7 +9,7 @@ TiGL depends on following software/libraries to build properly:
       - For deb based distros (Debian, Ubuntu, Mint...) <https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=liboce-dev>
    - **Mac**: Build OCE from sources (see https://github.com/tpaviot/oce/wiki/Build-(Mac-OSX))
   3. TiXI (http://tixi.googlecode.com)
-  4. Optional: Qt 4 (http://qt-project.org/) for building TiGLViewer
+  4. For TiGL Viewer (optional): Qt 4 (http://qt-project.org/)
 
 
 ### Windows
