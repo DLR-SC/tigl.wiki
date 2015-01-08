@@ -68,7 +68,7 @@ case TIGL_X_Z_PLANE:
 
 ### Automatic code formatting to TiGL style guide
 
-There is a nice code format tool, called Artistic Style (http://astyle.sourceforge.net/). It can be completely adapted to the TiGL style guidelines. The best of the tool is, that it only reformats the lines that don't match the style guidelines. Thus, it keeps manual formatting intact.
+There is a nice code format tool, called Artistic Style (http://astyle.sourceforge.net/). It can be completely adapted to the TiGL style guidelines. 
 
 The following options should be used:
 ```
@@ -78,12 +78,28 @@ The following options should be used:
 --indent=spaces=4
 --align-pointer=type
 --align-reference=type
+--max-instatement-indent=100
 ```
 
 The Beautifier plugin shipped with QtCreator supports Artistic Style, so you will be able to automatically format your code.
 
-Remember: **These code style guidelines are mandatory!!!**
+**Important: don't use automatic formatting on files that you didn't create. Most of the time, you should
+only format the code by hand.**
 
+### Automatic style checking
+We included a style checking tool into the TiGL source distribution. The style check can be executed via
+
+   ```bash
+   make checkstyle
+   ```
+
+from inside the build directory. If you want to check e.g. only the tigl/src directory, enter
+
+   ```bash
+   make checkstyle_src
+   ```
+
+Keep in mind that the style checking tool may have its own bugs an can produce false positives.
 
 # Git usage guidelines
 
