@@ -146,4 +146,34 @@ is converted into
  - Use a separate branch for each feature.
     Merge the feature branch into master after finishing feature development.
  - Don't force git pushes (```git push -f```).
-    Forcing push is evil and will probably cause armageddon. Only use, if you  REALLY know what you're doing.  
+    Forcing push is evil and will probably cause armageddon. Only use, if you  REALLY know what you're doing. 
+
+## Pull requests
+
+David Winterbottom described an effective way for managing pull requests. You should follow the following rules when dealing with pull requests: <http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github>
+
+### Pull requests for contributors
+
+ 1. Create a github account and fork the TiGL repository.
+
+ 2. Clone your fork of TiGL to your local machine 
+
+      ```bash
+      git clone ...
+      ```
+
+ 3. Create a separate branch (never commit to master!!!)
+
+      ```bash
+      git checkout -b feature/coolgui
+      ```
+
+ 4. Do your normal work i.e. committing things to your branch (git add, git commit ...)
+
+ 5. Push your commits to your github account
+
+      ```bash
+      git push origin feature/coolgui
+      ```
+
+ 6. In github, create pull request for the feature/coolgui branch
