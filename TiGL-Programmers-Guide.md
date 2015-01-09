@@ -1,7 +1,9 @@
 <!-- No auto-Table of Contents support! -->
 # Topics
  - [TiGL Style Guide](#tigl-mandatory-c-style-guidelines) 
- - [Git workflow](#git-usage-guidelines) 
+ - [Git usage](#git-usage-guidelines) 
+  - [Correct commit messages](#use-proper-commits-messages-for-automatic-change-log-creation)
+  - [Pull requests](#pull-requests)
 
 # TiGL Mandatory C++ Style Guidelines
 
