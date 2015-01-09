@@ -1,4 +1,8 @@
 <!-- No auto-Table of Contents support! -->
+# Topics
+ - [TiGL Style Guide](#TiGL Mandatory C++ Style Guidelines) 
+ - [Git workflow](#Git-usage-guidelines) 
+
 # TiGL Mandatory C++ Style Guidelines
 
 ### Tabs and Indentation
