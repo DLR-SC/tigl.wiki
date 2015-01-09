@@ -1,7 +1,7 @@
 <!-- No auto-Table of Contents support! -->
 # Topics
- - [TiGL Style Guide](#TiGL Mandatory C++ Style Guidelines) 
- - [Git workflow](#Git-usage-guidelines) 
+ - [TiGL Style Guide](#tigl-mandatory-c-style-guidelines) 
+ - [Git workflow](#git-usage-guidelines) 
 
 # TiGL Mandatory C++ Style Guidelines
 
