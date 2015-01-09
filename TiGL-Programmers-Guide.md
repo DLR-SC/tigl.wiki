@@ -183,3 +183,11 @@ David Winterbottom described an effective way for managing pull requests. You sh
       ```
 
  6. In github, create pull request for the feature/coolgui branch
+
+Once you started a pull request, your code will be reviewed by us. We might force you to perform some changes to e.g. fulfill our style guides or if there are any issues left in the code. Please perform the changes. In case of small changes, you can overwrite (amend) your old commit. Then force the push
+
+  ```bash
+  git push -f origin feature/coolgui
+  ```
+
+**Important: Only force pushes on "private" branches which aren't shared with other users. Never force push on master!**
