@@ -14,9 +14,12 @@ TiGL depends on following software/libraries to build properly:
 
 ### Windows
 
+We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Visual C++ Express also works. Other compilers should do as well, but we don't porivide any support for them.
+
  - Download the CMake installer from http://www.cmake.org/ and install it.
- - Download and install OpenCASCADE/OCE.
- - Optional: Download and install Qt 4
+ - Download OCE binaries for VS2010 from https://github.com/tpaviot/oce/releases and extract them.
+ - Download latest TiXI binaries from https://code.google.com/p/tixi/wiki/Downloads?tm=2
+ - Optional: Download and install Qt 4.8 for VS2010 from http://download.qt.io/archive/qt/4.8/
 
 ### Ubuntu / Debian Linux
 
