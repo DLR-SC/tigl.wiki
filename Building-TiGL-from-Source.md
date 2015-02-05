@@ -61,25 +61,3 @@ found in the "lib" directory of the build tree.
 ### Python interface
 
 If python is installed, the python interface will be automatically built at the compile phase. The resulting file `tiglwrapper.py` is located under `buildDir/lib/`. When using the TiGL installer, the python wrapper can be found in `installDir/share/tigl/python/`. To install the TiGL python wrapper, please copy this file in your `python/Lib/site-packages/` folder.
-
-
-
-## Step by Step guide for Windows, Eclipse and Visual Studio Compiler
-
- 1. Get all prerequisites as mentioned above, i.e.:  Cmake, TiXI, QT , OpenCascade , Eclipse CDT, git , Visual Studio C++ (Express editions are sufficient)
-		Be sure to use a 32 Bit Version of QT and TiXI ( QT Version 4.8.5 32x Bit ), even if you are running a 64bit OS.	
- 1. First you have to clone the TiGL git repository to your local machine.
-		You can do this by console: git clone https://code.google.com/p/tigl/
-		or you can use any Git-client software, e.g. the eclipse plugin Egit.		
- 1. Then start the Visual Studio Command Prompt. Then start Cmake-gui out of the VS-Console.
-		( if there is an error, you may have to change your registry: 
-		HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\System disableRegistryTools <-- 0 )
- 1. Then choose the source and destination directory and press "configure". Choose to create Eclipse nmake files.
-		After pressing configure the first time, it is most likely that some errors will occur.
-		Solve these errrors by adjusting following settings:
-			- cmake_install_prefix = install
-			- cmake_eclipse_executable = "your eclipse.exe" (optional)
-			- cmake_rc_compiler should be something like this: "C:/Program Files (x86)/Microsoft SDKs/Windows/v7.0A/Bin/RC.Exe"
- 1. Next, press configure again and then you can generate the files, by pressing on the generate button.
- 1. Now open eclipse **from the VS - Command Prompt** and import the built source-code as an existing Eclipse Project.
- 1. Build the project and you are done.
