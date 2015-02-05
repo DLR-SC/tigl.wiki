@@ -60,15 +60,6 @@ After a successful compilation, the compiled TiGL library and its interfaces can
 found in the "lib" directory of the build tree.
 
 
-### Fortran interface
-
-A Fortran compiler is not required to build the Fortran interface. However, as different Fortran compilers have different name manglings, it has to be specified for which fortran system the tixi interface should be build. CMake tries to find a Fortran installation, and configures TIXI to create the interface for this FORTRAN compiler. If Fortran could not be found the variable `CMAKE_Fortran_COMPILER` can be set manually. Valid options are:
- - ifort (Intel Fortran compiler)
- - gfortran
- - g77
- - g77_irix
- - f90
-
 ### Python interface
 
 If python is installed, the python interface will be automatically built at the compile phase. The resulting file `tiglwrapper.py` is located under `buildDir/lib/`. When using the TiGL installer, the python wrapper can be found in `installDir/share/tigl/python/`. To install the TiGL python wrapper, please copy this file in your `python/Lib/site-packages/` folder.
