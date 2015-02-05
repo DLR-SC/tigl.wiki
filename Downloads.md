@@ -33,7 +33,7 @@ The TIGL viewer is also available for Android. It can be downloaded from the [Go
 
 To build TIGL from source, please download the latest source package from the [Release](https://github.com/rainman110/tigl/releases) page. 
 
-Detailed build instructions can be found on the page [[Installation Howto]].
+Detailed build instructions can be found on the page [[Building-TiGL-from-Source]].
 
 ### Older Releases
 
