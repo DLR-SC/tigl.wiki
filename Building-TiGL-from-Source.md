@@ -12,14 +12,42 @@ TiGL depends on following software/libraries to build properly:
   4. For TiGL Viewer (optional): Qt 4 (http://qt-project.org/)
 
 
-### Windows
+## Windows
 
 We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Visual C++ Express also works. Other compilers should do as well, but we don't porivide any support for them.
 
+### Getting the prerequisites
  - Download the CMake installer from http://www.cmake.org/ and install it.
  - Download OCE binaries for VS2010 from https://github.com/tpaviot/oce/releases and extract them.
- - Download latest TiXI binaries from https://code.google.com/p/tixi/wiki/Downloads?tm=2
+ - Download and extract latest TiXI binaries from https://code.google.com/p/tixi/wiki/Downloads?tm=2
  - Optional: Download and install Qt 4.8 for VS2010 from http://download.qt.io/archive/qt/4.8/
+
+### Build steps:
+ 1. Extract the TiGL Code to a directory of your choice. In this tutorial, the directory will be d:\src\tigl
+ 2. Open the command shell (Press Windows key and type in cmd.exe)
+ 3. Change into the TiGL source directory, e.g.
+
+   ```
+   cd d:\src\tigl
+   ```
+ 4. Create a build directory and change into it
+
+   ```
+   mkdir build && cd build
+   ```
+ 5. Create the building environment by running cmake
+
+   ```
+   cmake -G "Visual Studio 10 2010" -DTIXI_PATH=d:\src\tixi-binaries -DCASROOT=d:\src\oce-binaries -DCMAKE_INSTALL_PREFIX=install ..
+   ```
+   You might change the paths where you extracted TiXI and OCE.
+
+ 6. If everything is fine, close the command shell. Open the Windows Explorer and go to the ```d:\src\tigl\build```
+    directory. Open the TIGL.sln file with Visual C++.
+
+ 7. In Visual C++, perform the *Release* build of the ALL_BUILD project. The Debug build would require a special OCE debug version.
+
+ 8. Finally install TiGL by building the INSTALL project. You can find the installed TiGL in ```d:\src\tigl\build\install```
 
 ### Ubuntu / Debian Linux
 
