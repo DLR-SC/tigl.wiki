@@ -85,11 +85,16 @@ We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Vis
 
 ## Mac OS X
 
-Download the CMake installer from http://www.cmake.org/ and install it.
+### Getting the prerequisites
+ * Download the CMake installer from http://www.cmake.org/ and install it.
+ * Download the OCE source and build it as described in the [OCE wiki](https://github.com/tpaviot/oce/wiki/Build-%28Mac-OSX%29)
+ * Build TiXI from source (see https://code.google.com/p/tixi/wiki/InstallationHowto)
+ * (Optional) Download and install QT 4.8. (http://download.qt.io/archive/qt/4.8/)
 
-Build OCE as described [here](https://github.com/tpaviot/oce/wiki/Build-%28Mac-OSX%29)
-
-Download and install QT 4.8 or newer. Tixi has to be build from source (see https://code.google.com/p/tixi/wiki/InstallationHowto)
+To build TiGL, follow the same build steps for linux. In the cmake configuration, you have to add the OCE installation directory and the TiXI installataion directory:
+```sh
+cmake -DTIXI_PATH=$HOME/src/tixi/build/install -DCASROOT=$HOME/src/oce/build/install -DCMAKE_INSTALL_PREFIX=install ..
+```
 
 
 ## Python interface
