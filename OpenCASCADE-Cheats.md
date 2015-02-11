@@ -19,6 +19,14 @@ The opencascade reference documentation: http://dev.opencascade.org/doc/refman/h
 | point -> surface | `GeomAPI_ProjectPointOnSurf`  |
 | curve -> surface | `GeomProjLib::Project`        |
 
+### Downcast handles of geometric objects
+
+**Example**:
+```cpp
+Handle_Geom2d_Line line   = Handle_Geom2d_Line(new Geom2d_Line(gp_Pnt2d(u1, v2), gp_Dir2d(0, v1-v2)));
+Handle_Geom2d_Curve::DownCast(line);
+
+```
 
 ### Get curve length
 
