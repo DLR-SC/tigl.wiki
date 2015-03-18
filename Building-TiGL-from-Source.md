@@ -5,7 +5,7 @@ We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Vis
 ### Getting the prerequisites
  - Download the CMake installer from http://www.cmake.org/ and install it.
  - Download OCE binaries for VS2010 from https://github.com/tpaviot/oce/releases and extract them.
- - Download and extract latest TiXI binaries from https://code.google.com/p/tixi/wiki/Downloads?tm=2
+ - Download and extract latest TiXI binaries from https://github.com/DLR-SC/tixi/releases
  - Optional: Download and install Qt 4.8 for VS2010 from http://download.qt.io/archive/qt/4.8/
 
 ### Build steps:
