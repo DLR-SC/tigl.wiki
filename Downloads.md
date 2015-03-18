@@ -36,4 +36,4 @@ Detailed build instructions can be found on the page [[Building-TiGL-from-Source
 
 Older releases are available here:
  - [Versions after 2.1.1](https://github.com/DLR-SC/tigl/releases)
- - [Versions before 2.1.1 ](http://code.google.com/p/tigl/downloads/list)
+ - [Versions before 2.1.1 ](https://sourceforge.net/projects/tigl/files/Releases/)
