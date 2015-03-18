@@ -88,7 +88,7 @@ We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Vis
 ### Getting the prerequisites
  * Download the CMake installer from http://www.cmake.org/ and install it.
  * Download the OCE source and build it as described in the [OCE wiki](https://github.com/tpaviot/oce/wiki/Build-%28Mac-OSX%29)
- * Build TiXI from source (see https://code.google.com/p/tixi/wiki/InstallationHowto)
+ * Build TiXI from source (see https://github.com/DLR-SC/tixi/wiki/InstallationHowto)
  * (Optional) Download and install QT 4.8. (http://download.qt.io/archive/qt/4.8/)
 
 To build TiGL, follow the same build steps for linux. In the cmake configuration, you have to add the OCE installation directory and the TiXI installataion directory:
