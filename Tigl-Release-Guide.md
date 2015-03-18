@@ -37,7 +37,8 @@ make package_source
 ```
 mkdir release
 cd release
-git clone https://code.google.com/p/tigl/ tigl/
+git clone git@github.com:DLR-SC/tigl.git 
+cd tigl
 mkdir build
 cd build
 cmake-gui ../tigl
@@ -51,7 +52,7 @@ make package_source
 scp TIGL-2.1.1-Source.tar.gz TIGL-2.1.1-win32.exe TIGL-2.1.1-win64.exe <sourceforge-username>,tigl@frs.sourceforge.net:/home/frs/project/tigl/Releases/2.1.1/
 ```
 
- - Adapt [[Downloads]] wiki page to link to the new packages and add entry to the news in [project home page](http://code.google.com/p/tigl)
+ - Add new realease in the [Github releases page](https://github.com/DLR-SC/tigl/releases) and upload the 4 windows binaries (win32.exe, win32.zip, win64.exe, win64.zip).
 
  - Do the openSUSE-build-service build (works best on Ubuntu)
   - On an Ubuntu 13.10 virtual machine you need
