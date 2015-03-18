@@ -55,7 +55,7 @@ From now on, we assume, that each downloaded file is located under ~/Downloads/.
 
  ```bash
  cd 3rdparty-android
- git clone https://code.google.com/p/tixi/
+ git clone https://github.com/DLR-SC/tixi.gi
  ```
  - Prepare tixi for android build by typing in
  
@@ -76,7 +76,7 @@ From now on, we assume, that each downloaded file is located under ~/Downloads/.
 
  ```bash
  cd ~/Devel
- git clone -b android https://code.google.com/p/tigl
+ git clone -b android https://github.com/DLR-SC/tigl.git
  cd tigl
  ```
  - Configure tigl with cmake
