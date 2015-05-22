@@ -274,3 +274,25 @@ DBrep_IsoBuilder isoBuilder(face, DBL_MAX, 2);
 // Get first u iso curve
 Geom2d_AdapterCurve curve = isoBuilder.HatchingCurve(1);
 ```
+
+### Split shapes
+
+Use Salomes splitting routine:
+**Example**:
+
+```cpp
+GEOMAlgo_Splitter splitter;
+splitter.AddArgument(face);
+splitter.AddTool(edge);
+splitter.AddTool(edge2);
+splitter.Perform();
+TopoDS_Shape res = splitter.Shape();
+```
+If one of the shapes is constructed out of 2d Geometries, it is imperative to add 3d attributes by
+```cpp
+// add 3d attributes to an edge constructed out of 2d geometry
+BRepLib::BuildCurves3d(edge);
+```
+
+    
+    TopoDS_Shape res = splitter.Shape();
