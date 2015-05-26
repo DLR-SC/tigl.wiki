@@ -4,10 +4,11 @@ We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Vis
 
 ### Getting the prerequisites
  - Download the CMake installer from http://www.cmake.org/ and install it.
- - Build OpenCASCADE, first apply the opencascade patches from our patches directory. 
-   The recommended OpenCASCADE version is 6.8.0/ OCE-0.17.
+ - Download the OCE MSVC2010 binaries from https://github.com/tpaviot/oce/releases. We recommend the version
+   0.17 that fixes many problems of older releases. Alternatively, build oce by yourself and apply the patches
+   from our patches directory.
  - Download and extract latest TiXI binaries from https://github.com/DLR-SC/tixi/releases
- - Optional: Download and install Qt 4.8 for VS2010 from http://download.qt.io/archive/qt/4.8/
+ - Optional: Download and install Qt for VS2010 from http://download.qt.io.
 
 ### Build steps:
  1. Extract the TiGL Code to a directory of your choice. In this tutorial, the directory will be d:\src\tigl
