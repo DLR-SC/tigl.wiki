@@ -13,7 +13,6 @@ python createChangeLog.py -o <old-version> -n <new-version>
    - The change log must be written in RST format. In particular use a newline above each indented block within a listing.
    - There is one exception to the above rule: Do not include a newline after the main items "Changed API", "General Changes", etc..
 
-  - Convert the updated `ChangeLog` to Google code wiki syntax and upload it to [[Last Changes]]
 ```
 python changeLogToWikiAndDoc.py
 ```
@@ -26,33 +25,7 @@ python changeLogToWikiAndDoc.py
   - Chameleon_tigl_win64
   - Chameleon_tigl_api_doxygen (this creates and uploads the new documentation)
 
- - Create source code package using
-```
-make package_source
-```
- Note, that everything that is inside the source directory will be also in the source package. 
- Thus you should work with a separate build directory outside the source. 
- Therefore its recommended to use a fresh clone and build outside of the source directory.
- For example: 
-```
-mkdir release
-cd release
-git clone git@github.com:DLR-SC/tigl.git 
-cd tigl
-mkdir build
-cd build
-cmake-gui ../tigl
-make package_source
-```
-
- - Upload packages (source and binaries) to sourceforge:
-  - Create new subfolder on sourceforge e.g. `Files/Releases/2.1.1/`
-  - Upload e.g.
-```
-scp TIGL-2.1.1-Source.tar.gz TIGL-2.1.1-win32.exe TIGL-2.1.1-win64.exe <sourceforge-username>,tigl@frs.sourceforge.net:/home/frs/project/tigl/Releases/2.1.1/
-```
-
- - Add new realease in the [Github releases page](https://github.com/DLR-SC/tigl/releases) and upload the 4 windows binaries (win32.exe, win32.zip, win64.exe, win64.zip).
+ - Add new release in the [Github releases page](https://github.com/DLR-SC/tigl/releases) and upload the 4 windows binaries (win32.exe, win32.zip, win64.exe, win64.zip).
 
  - Do the openSUSE-build-service build (works best on Ubuntu)
   - On an Ubuntu 13.10 virtual machine you need
@@ -65,11 +38,11 @@ osc
 ```
   then, get the TIGL directory form openSUSE build service
 ```
-osc checkout home:martinsiggel/TIGL
+osc checkout science:dlr/TiGL
 ```
   - Go into the TIGL directory of the osc project
 ```
-cd home:martinsiggel/TIGL
+cd science:dlr/TiGL
 ```
   - Update your local copy using
 ```
