@@ -18,7 +18,7 @@ Build for Lion and above see [releases page](https://github.com/DLR-SC/tigl/rele
 
 ## Linux
 
-Binary packages of TiGL for the common Linux distributions can be downloaded from our [Open Build Service site](https://software.opensuse.org/download.html?project=home%3Amartinsiggel&package=tigl) or the [releases page](https://github.com/DLR-SC/tigl/releases).
+Binary packages of TiGL for the common Linux distributions can be downloaded from our [Open Build Service site](https://software.opensuse.org/download.html?project=science:dlr&package=tigl) or the [releases page](https://github.com/DLR-SC/tigl/releases).
 
 If you can't install binary packages on your system (e.g. if you don't have root privileges), please download and run the following script to download the binary files: [get_tigl_tixi.sh](https://raw.githubusercontent.com/DLR-SC/tigl/master/misc/get_tigl_tixi.sh)
 
