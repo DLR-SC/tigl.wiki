@@ -158,7 +158,16 @@ is converted into
 
 David Winterbottom described an effective way for managing pull requests. You should follow the following rules when dealing with pull requests: <http://codeinthehole.com/writing/pull-requests-and-other-good-practices-for-teams-using-github>
 
-### Pull requests for contributors
+### Pull request guidelines
+The following guidelines should help the maintainer and the contributer to manage PRs as fast as possible. A PR should be easily reviewable and therefore should not contain too many changes at once. Here are the guidelines: 
+
+ * Each PR should be associated to an issue. This helps later, to figure out the rationals of those commits. If no issue exist, create a new one!
+ * Don't put unrelated commits into one PR. This makes reviewing the changes very hard.
+ * After creating a PR, don't push new commits into the branch. Only push new commits, if you are asked to change anything.
+ * Please be patient :). Your commit will be merged as soon we have time.
+  
+
+### Pull requests workflow
 
  1. Create a github account and fork the TiGL repository.
 
