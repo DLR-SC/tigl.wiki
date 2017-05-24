@@ -2,7 +2,7 @@
 # Topics
  - [TiGL Style Guide](#tigl-mandatory-c-style-guidelines) 
  - [Git usage](#git-usage-guidelines) 
-  - [Correct commit messages](#use-proper-commits-messages-for-automatic-change-log-creation)
+  - [Correct commit messages](#correct-commit-messages)
   - [Pull requests](#pull-requests)
 
 # TiGL Mandatory C++ Style Guidelines
@@ -109,8 +109,32 @@ Keep in mind that the style checking tool may have its own bugs an can produce f
 
 # Git usage guidelines
 
-## Use proper commits messages for automatic change log creation
+## Correct commit messages
 
+This is the mandatory structure of each git commit:
+
+ - A heading of maximum 50 characters. This is a short but concise description of the commit.
+ - An empty line
+ - A longer description of the commit, including ideas and rationals. Each line of this text 
+   may contain up to 72 characters.
+ - An empty line
+ - A related issue. E.g. ```Fixes issue #120```. This is very important, as it increases the transparency of code changes. The line should contain a `#` sign following the issue number. Also it should containt a word like "fixed, fixes, addresses".
+
+Here's an example of a correct commit message:
+```
+Unified interface to CAD exports
+
+This commit unifies the interfaces to the following
+file formats. BRep, IGES, and STEP.
+This is done by using one common base class that defines
+the interface. The private methods WriteImpl must be
+implemented for the concrete writing procedure.
+Also fixed some compiler warnings.
+
+Addresses issue #122
+```
+
+### Classification of git commits
 During the [release process](Tigl-Release-Guide), the commit messages are parsed and separated into five categories in order to create a change log file in restructured text format automatically. Afterwards, this file is converted to Latex and Google code wiki syntax.
 You should choose your commit message such, that it is correctly classified. For example the following commit message:
 
