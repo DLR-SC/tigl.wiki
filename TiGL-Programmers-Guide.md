@@ -2,8 +2,8 @@
 # Topics
  - [TiGL Style Guide](#tigl-mandatory-c-style-guidelines) 
  - [Git usage](#git-usage-guidelines) 
-  - [Correct commit messages](#correct-commit-messages)
-  - [Pull requests](#pull-requests)
+   - [Correct commit messages](#correct-commit-messages)
+   - [Pull requests](#pull-requests)
 
 # TiGL Mandatory C++ Style Guidelines
 
