@@ -18,21 +18,16 @@ python changeLogToWikiAndDoc.py
 ```
  - Bump Version number in main CMakeLists.txt
  - Push updated `ChangeLog` file
- - Create a git tag using the version number as a tag name and prepend a "v". For example v2.0.2
+ - Create a git tag using the version number as a tag name and prepend a "v". For example v2.0.2. Push the tag to github. This will automatically create and upload all build artifacts (documentation, windows, mac). Wait to finish.
 
- - Log into the DLR jenkins site. Call following jobs (if they didn't run automatically) and download the binary packages (win32.exe and win64.exe)
-  - Chameleon_tigl_win32
-  - Chameleon_tigl_win64
-  - Chameleon_tigl_api_doxygen (this creates and uploads the new documentation)
+ - Edit the changelog for the new release on the github release page.
 
- - Add new release in the [Github releases page](https://github.com/DLR-SC/tigl/releases) and upload the 4 windows binaries (win32.exe, win32.zip, win64.exe, win64.zip).
-
- - Do the openSUSE-build-service build (works best on Ubuntu)
-  - On an Ubuntu 13.10 virtual machine you need
+## Linux releases with the  openSUSE-build-service
+  - On an Ubuntu 16.04 virtual machine you need
 ```
 sudo apt-get install osc devscripts fakeroot cdbs rpm rpm2cpio python-urlgrabber python-m2crypto python-rpm
 ```
-  Moreover, download and install all packages from [- If you do this for the first time, sign in to openSUSE build service at [https://build.opensuse.org/](http://download.opensuse.org/repositories/openSUSE:/Tools/xUbuntu_13.10/]) and connect by typing
+  Moreover, download and install all packages from [- If you do this for the first time, sign in to openSUSE build service at [https://build.opensuse.org/](http://download.opensuse.org/repositories/openSUSE:/Tools/xUbuntu_16.04/]) and connect by typing
 ```
 osc   
 ```
@@ -54,7 +49,6 @@ make_release.sh <oldversion> <newversion>
 ```
 
   This command changes the build files for rpms and debs and makes two test builds.
-  - Fix changelog in TIGL.spec
   - Commit the local changes to open build service using
 ```
 osc commit -m "updated tigl to version x.y.z"
