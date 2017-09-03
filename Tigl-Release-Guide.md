@@ -27,7 +27,7 @@ python changeLogToWikiAndDoc.py
 ```
 sudo apt-get install osc devscripts fakeroot cdbs rpm rpm2cpio python-urlgrabber python-m2crypto python-rpm
 ```
-  Moreover, download and install all packages from [- If you do this for the first time, sign in to openSUSE build service at [https://build.opensuse.org/](http://download.opensuse.org/repositories/openSUSE:/Tools/xUbuntu_16.04/]) and connect by typing
+  Moreover, download and install all packages from [here](http://download.opensuse.org/repositories/openSUSE:/Tools/xUbuntu_16.04/). If you do this for the first time, sign in to openSUSE build service at [https://build.opensuse.org/]() and connect to it by typing
 ```
 osc   
 ```
