@@ -74,6 +74,7 @@ case TIGL_X_Z_PLANE:
 
 ### Automatic code formatting to TiGL style guide
 
+#### Artistic Style ####
 There is a nice code format tool, called Artistic Style (http://astyle.sourceforge.net/). It can be completely adapted to the TiGL style guidelines. 
 
 The following options should be used:
@@ -91,6 +92,32 @@ The Beautifier plugin shipped with QtCreator supports Artistic Style, so you wil
 
 **Important: don't use automatic formatting on files that you didn't create. Most of the time, you should
 only format the code by hand.**
+
+#### Clang-Format ####
+
+The Clang-Format Tool can also be used to reformat the code to the TiGL style. Here are the settings that should comply to our style.
+```
+BasedOnStyle: LLVM
+IndentWidth: 4
+SortIncludes:    false
+ColumnLimit:     120
+AlignTrailingComments: false
+AccessModifierOffset: -4
+AlignConsecutiveAssignments: true
+ReflowComments:  false
+BraceWrapping:   
+  AfterClass:    true
+  AfterFunction: true
+  BeforeElse: true
+  BeforeCatch: true
+  AfterNamespace:  true
+  AfterEnum: true
+BreakBeforeBraces: "Custom"
+PointerAlignment: Left
+AllowShortFunctionsOnASingleLine: false
+NamespaceIndentation: Inner
+BreakConstructorInitializersBeforeComma: true
+```
 
 ### Automatic style checking
 We included a style checking tool into the TiGL source distribution. The style check can be executed via
