@@ -1,9 +1,27 @@
 <!-- No auto-Table of Contents support! -->
 # Topics
+ - [ General programming guidelines](#general-programming-guidelines-compilers--c-standard)
  - [TiGL Style Guide](#tigl-mandatory-c-style-guidelines) 
  - [Git usage](#git-usage-guidelines) 
    - [Correct commit messages](#correct-commit-messages)
    - [Pull requests](#pull-requests)
+
+# General programming guidelines (compilers / C++ standard)
+
+TiGL runs on several old machines and we also currently support the python 2.7 extension module of TiGL. This implies some restrictions on the compilers and the C++ standard.
+
+Minimum supported compiler version:
+ - Windows: Visual C++ 2008 (recommended compiler for Python 2.7 on Windows)
+ - Linux: GCC 4.3
+
+Recommended compilers:
+ - Windows: Visual C++ 2015 64 bit
+ - Linux: GCC 4.8 or higher
+ - macOS: Clang 6 or higher
+
+C++ Standard:
+ - C++ 98/2003 only
+ - If C++11 constructs are used, a fallback code has to be generated for older compilers. In many cases, there are boost alternatives, such as boost::shared_ptr.
 
 # TiGL Mandatory C++ Style Guidelines
 
