@@ -25,6 +25,11 @@ C++ Standard:
 
 # TiGL Mandatory C++ Style Guidelines
 
+### General style
+ - Each file should contain the short APACHE license header at the beginning
+   including a copyright note. An example can be found here: 
+https://github.com/DLR-SC/tigl/blob/cpacs_3/src/exports/CTiglCADExporter.h#L1
+
 ### Tabs and Indentation
 
  - Use 4 spaces indentation. **Don't use tabs!**
