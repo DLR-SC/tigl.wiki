@@ -98,7 +98,7 @@ case TIGL_X_Z_PLANE:
 ### Automatic code formatting to TiGL style guide
 
 #### Artistic Style ####
-There is a nice code format tool, called Artistic Style (http://astyle.sourceforge.net/). It can be completely adapted to the TiGL style guidelines. 
+There is a nice code format tool, called Artistic Style (http://astyle.sourceforge.net/). It can be completely adapted to the TiGL style guidelines. We found, that **AStyle 2.05** works best for our coding style!
 
 The following options should be used:
 ```
