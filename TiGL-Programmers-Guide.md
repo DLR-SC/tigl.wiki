@@ -109,6 +109,7 @@ The following options should be used:
 --align-pointer=type
 --align-reference=type
 --max-instatement-indent=100
+--pad-oper
 ```
 
 The Beautifier plugin shipped with QtCreator supports Artistic Style, so you will be able to automatically format your code.
