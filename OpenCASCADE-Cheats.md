@@ -94,7 +94,7 @@ profileBuilder.Add(profiles, myEdge4);
 
  ```cpp
  TopoDS_Shape myShape= ...;
- for(TopoDS_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); faceExplorer.Next())
+ for(TopExp_Explorer faceExplorer(myShape, TopAbs_FACE); faceExplorer.More(); faceExplorer.Next())
  {
      // get current face and convert to TopoDS_Face
      const TopoDS_Face& face = TopoDS::Face(faceExplorer.Current());
