@@ -42,11 +42,11 @@ We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Vis
  1. Please add our package repository matching your distribution via
 
    ```sh
-   echo 'deb http://download.opensuse.org/repositories/home:martinsiggel/xUbuntu_13.04/ /' >> /etc/apt/sources.list.d/tigl.list 
+   echo 'deb http://download.opensuse.org/repositories/science:/dlr/xUbuntu_16.04/ /' >> /etc/apt/sources.list.d/tigl.list 
    sudo apt-get update
    ```
 
-   Replace the string xUbuntu_13.04 by your distribution id. This allows installing opencascade 
+   Replace the string xUbuntu_16.04 by your distribution id. This allows installing opencascade 
    and tixi from out repository.
 
  2. Install the dependencies via
