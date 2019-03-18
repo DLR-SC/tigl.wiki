@@ -8,11 +8,11 @@
 
 # General programming guidelines (compilers / C++ standard)
 
-TiGL runs on several old machines and we also currently support the python 2.7 extension module of TiGL. This implies some restrictions on the compilers and the C++ standard.
+TiGL requires a C++ 11 capable compiler. All C++ 11 features can be used.
 
 Minimum supported compiler version:
- - Windows: Visual C++ 2008 (recommended compiler for Python 2.7 on Windows)
- - Linux: GCC 4.3
+ - Windows: Visual C++ 2013
+ - Linux: GCC 4.8
 
 Recommended compilers:
  - Windows: Visual C++ 2015 64 bit
@@ -20,8 +20,7 @@ Recommended compilers:
  - macOS: Clang 6 or higher
 
 C++ Standard:
- - C++ 98/2003 only
- - If C++11 constructs are used, a fallback code has to be generated for older compilers. In many cases, there are boost alternatives, such as boost::shared_ptr.
+ - C++ 11 and older
 
 # TiGL Mandatory C++ Style Guidelines
 
