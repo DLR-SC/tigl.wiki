@@ -1,10 +1,10 @@
 ## Windows
 
-We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Visual C++ Express also works. Other compilers should do as well, but we don't porivide any support for them.
+We recommend building TiGL with Visual C++ 2015 as a 64bit variant. The free Visual C++ Express also works. Other compilers should do as well, but we don't porivide any support for them.
 
 ### Getting the prerequisites
  - Download the CMake installer from http://www.cmake.org/ and install it.
- - Download and extract our precompiled OCE MSVC2010 binaries from sourceforge: https://sourceforge.net/projects/tigl/files/Thirdparty/oce.017.win32_msvc2010_static.7z/download. Alternatively, build oce by yourself and apply the patches
+ - Download and extract our precompiled OCE MSVC2015 binaries from sourceforge: https://sourceforge.net/projects/tigl/files/Thirdparty/oce.0.17.2.win64_msvc2015_static.7z/download. Alternatively, build oce by yourself and apply the patches
    from our patches directory.
  - Download and extract latest TiXI binaries from https://github.com/DLR-SC/tixi/releases
  - Optional: Download and install Qt for VS2010 from http://download.qt.io.
@@ -25,7 +25,7 @@ We recommend building TiGL with Visual C++ 2010 as a 32bit variant. The free Vis
  5. Create the building environment by running cmake
 
    ```
-   cmake -G "Visual Studio 10 2010" -DTIXI_PATH=d:\src\tixi-binaries -DCASROOT=d:\src\oce-binaries -DCMAKE_INSTALL_PREFIX=install ..
+   cmake -G "Visual Studio 14 2015 Win64" -DTIXI_PATH=d:\src\tixi-binaries -DCASROOT=d:\src\oce-binaries -DCMAKE_INSTALL_PREFIX=install ..
    ```
    You might change the paths where you extracted TiXI and OCE.
 
