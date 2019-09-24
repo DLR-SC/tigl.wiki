@@ -11,7 +11,7 @@
 TiGL requires a C++ 11 capable compiler. All C++ 11 features can be used.
 
 Minimum supported compiler version:
- - Windows: Visual C++ 2013
+ - Windows: Visual C++ 2015
  - Linux: GCC 4.8
 
 Recommended compilers:
