@@ -20,7 +20,7 @@ python changeLogToWikiAndDoc.py
  - Push updated `ChangeLog` file
  - Create a git tag using the version number as a tag name and prepend a "v". For example v2.0.2. Push the tag to github. This will automatically create and upload all build artifacts (documentation, windows, mac). Wait to finish.
 
- - Edit the changelog for the new release on the github release page.
+ - Doublecheck the changelog for the new release on the github release page.
 
 ## Linux releases with the  openSUSE-build-service
   - On an Ubuntu 16.04 virtual machine you need
