@@ -2,7 +2,7 @@
 
 # A guide for making TiGL releases
 
- - Testing!!!
+ - Testing!!! Follow the check list on [Integration-and-Release-testing-concept](https://github.com/DLR-SC/tigl/wiki/Integration-and-Release-testing-concept)
  - Update the `ChangeLog` file. The following command will prepend a draft of change logs to the `ChangeLog` file
 ```
 cd misc/createChangeLog
