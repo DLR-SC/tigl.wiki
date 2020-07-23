@@ -5,7 +5,7 @@
 
 # Integration tests: # 
   * In github, we run the public integration tests as nightly runs.
-  * In gitlab, we run both public and private integration tests as nightly builds on all test cases based in TiGL master.
+  * In DLR gitlab, we run both public and private integration tests as nightly builds on all test cases based in TiGL master.
   * We also use the cpacs examples files from tigl/tests/unittests/TestData for integration tests.
   * Run valgrind on unittests or unittest selection (tbd)
 
@@ -14,6 +14,6 @@
   - [ ] Run integration for example repositories
   - [ ] Bindings must be tested
   - [ ] Artefacts have to be tested (to be decided how, automatized in CI, part of unittests testing stage)
-  - [ ]Screenshots must be looked at before release
+  - [ ] Screenshots must be looked at before release
      
      
