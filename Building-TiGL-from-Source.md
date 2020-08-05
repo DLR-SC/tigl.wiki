@@ -42,8 +42,9 @@ We recommend building TiGL with Visual C++ 2015 as a 64bit variant. The free Vis
  1. Please add our package repository matching your distribution via
 
    ```sh
-   echo 'deb http://download.opensuse.org/repositories/science:/dlr/xUbuntu_16.04/ /' >> /etc/apt/sources.list.d/tigl.list 
-   sudo apt-get update
+echo 'deb http://download.opensuse.org/repositories/science:/dlr/xUbuntu_16.04/ /' | sudo tee /etc/apt/sources.list.d/science:dlr.list
+curl -fsSL https://download.opensuse.org/repositories/science:dlr/xUbuntu_16.04/Release.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/science:dlr.gpg > /dev/null
+sudo apt update
    ```
 
    Replace the string xUbuntu_16.04 by your distribution id. This allows installing opencascade 
