@@ -16,7 +16,9 @@ The opencascade reference documentation: http://dev.opencascade.org/doc/refman/h
 | Task             | Function/Class                |
 |------------------|-------------------------------|
 | point -> curve   | `GeomAPI_ProjectPointOnCurve` |
+|                  | `ShapeAnalysis_Curve`         |
 | point -> surface | `GeomAPI_ProjectPointOnSurf`  |
+|                  | `ShapeAnalysis_Surface`       |
 | curve -> surface | `GeomProjLib::Project`        |
 
 ### Downcast handles of geometric objects
