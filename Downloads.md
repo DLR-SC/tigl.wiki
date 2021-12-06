@@ -1,12 +1,12 @@
 ## The current version
 
-For detailed info on what's new in the current version, read the [Last Changes](https://github.com/DLR-SC/tigl/releases).
+For detailed info on what's new in the current version, read the [Last Changes](https://linkify.me/wIkyYkG).
 
 Please make sure that you choose the right package for your PC. Our precompiled packages are shipped with all required libraries, including OpenCASCADE and Qt. There is no need to install them separately. If you experience any issues, please submit them to our [issue tracker](https://github.com/DLR-SC/tigl/issues).
 
 ## Windows
 
-For Windows binaries see the [releases page](https://github.com/DLR-SC/tigl/releases)
+For Windows binaries see the [releases page](https://linkify.me/wIkyYkG)
 
 ### Nightly Builds
 
