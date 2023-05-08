@@ -19,22 +19,22 @@ Place documentation of class members in same line after declaration like this
 
 # What should be documented:
 
-## Classes:
+### Classes:
 @file  
 @brief Description about the functionality which is provided by the class  
 
-## Constructors: 
+### Constructors: 
 @brief Provide information about how the instanciated object will be initialized  
 @param describe Input-Parameters, because it might not be ovious to everybody what they might belong to, where they might come from 
 
-## Functions: 
+### Functions: 
 @brief description about what function is used for or what it does  
 @param describe parameter and provide information about parameter-modification in function if parameter is modified 
 
-## class members:
+### class members:
 short description about what the class member represents
 
-## Code:
+### Code:
 Please provide code documentation right away when writing new code.   
 Either you will need it yourself a few days after you wrote the code (and totally forgot what you were thinking...)
 or somebody else will have a much easier job to check your code or maintain the software even months later.
