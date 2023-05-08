@@ -10,3 +10,4 @@ Welcome to the TiGL Wiki!
  * [Programmers guide (Style, Git usage...)](TiGL-Programmers-Guide)
  * [Release guide](Tigl-Release-Guide)
  * [Annotation scheme for bindings generator](Python-Wrapper)
+ * [Short Documentation Guide](Short-Documentation-Guide)
