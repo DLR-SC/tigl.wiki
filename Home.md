@@ -6,7 +6,7 @@ Welcome to the TiGL Wiki!
  * [Building](Building-TiGL-from-Source)
  * [Building on Android](TiGL-Viewer-Android)
 
-## Developer related informations
+## Developer related information
  * [Programmers guide (Style, Git usage...)](TiGL-Programmers-Guide)
  * [Release guide](Tigl-Release-Guide)
  * [Annotation scheme for bindings generator](Python-Wrapper)
