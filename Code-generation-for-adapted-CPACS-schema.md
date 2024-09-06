@@ -38,6 +38,6 @@ cd </path/to/tigl>/build
 cmake ..
 make [install]
 ```
-7. As mentioned above: Repeat the steps 5 and 6 for regenerate the source code
+7. As mentioned above: Repeat the steps 5 and 6 to regenerate the source code
 
 **Note**: If TiGL does not compile, there might be some changes necessary elsewhere in the source code, since, e.g., object names or structures might differ from before. This is depending on the adaptions in `cpacs_schema.xsd` and cannot be described in general.
