@@ -13,7 +13,7 @@ git submodule update
 2. To sucessfully build the submodule, a special version of boost has to be used. For that, clone the initially created `tigl-bld` environment, activate it and install boost at version 1.71. The new environment's name, of course, can be chosen individually:
 ```console
 conda create --name tigl-bld_boost_1_71 --clone tigl-bld
-activate tigl-bld_boost_1_71
+conda activate tigl-bld_boost_1_71
 conda install boost=1.71
 ```
 3. Now, switch to the submodule folder, create a build folder and move into it:
