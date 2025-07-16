@@ -1,4 +1,4 @@
-# Short Overview over Dependencies for TiGL Developers
+# Short Overview on Dependencies for TiGL Developers
 
 Generator updates can affect the whole build chain. So following summary should help developers keep track of dependencies, important paths and the process of testing (TiGL and Generator unit tests, Python tests).
 
