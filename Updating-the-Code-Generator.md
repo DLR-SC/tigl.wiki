@@ -29,17 +29,15 @@ The generator version is integrated via git submodule. If TiGl requires a new ge
 
 ## Remember:
 
-### Generator input:
-
-[tigl/cpacs_gen_input/*](https://github.com/DLR-SC/tigl/tree/master/cpacs_gen_input)
-
-### Generated output:
-
-[tigl/src/generated/*](https://github.com/DLR-SC/tigl/tree/master/src/generated)
-
 TiGL relies on the CPACS Schema via XSD file (tigl/cpacs_gen_input/cpacs_schema.xsd), which is processed by the generator (set paths of tixi and tigl in CMAKE for building and executing the generator). 
 It generates classes for each element, which can be customized via inheritance. 
 If so make sure to update following input file for the generator: tigl/cpacs_gen_input/CustomTypes.txt .
+
+You will find all input/output files here:
+
+> Generator input: [tigl/cpacs_gen_input/*](https://github.com/DLR-SC/tigl/tree/master/cpacs_gen_input)
+
+> Generated output: [tigl/src/generated/*](https://github.com/DLR-SC/tigl/tree/master/src/generated)
 
 Be sure not to customize a generated file! All changes will be overwritten next time the classes get generated. You will have to create the new class yourself (naming convention: CPACSType->CCPACSType).
 
