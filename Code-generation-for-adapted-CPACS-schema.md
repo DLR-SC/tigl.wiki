@@ -10,11 +10,9 @@ cd </path/to/tigl>
 git submodule init
 git submodule update
 ```
-2. To sucessfully build the submodule, a special version of boost has to be used. For that, clone the initially created `tigl-bld` environment, activate it and install boost at version 1.71. The new environment's name, of course, can be chosen individually:
+2. To sucessfully build the submodule, activate the `tigl-bld` environment which initially created during TiGL's build process:
 ```console
-conda create --name tigl-bld_boost_1_71 --clone tigl-bld
-conda activate tigl-bld_boost_1_71
-conda install boost=1.71
+conda activate tigl-bld
 ```
 3. Now, switch to the submodule folder, create a build folder and move into it:
 ```console
@@ -26,7 +24,7 @@ cd build
 ```console
 cmake .. -DTIGL_PATH=</absolute/path/to/tigl>
 ```
-All those steps before only have to be executed once when first initializing the generator. When generating the TiGL source code files again afterwards and everything mentioned above is available, the next steps are enough:
+All those steps before have to be executed only once when first initializing the generator. When generating the source code again afterwards and everything mentioned above is available, the next steps are enough:
 
 5. Within the cpacs_tigl_gen `build` directory build the `generate` target. This automatically generates all the changes and new source code files:
 ```console
